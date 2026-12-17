@@ -1,0 +1,41 @@
+{
+  "name": "hostel-mess-sql-os",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animated 3D PWA Frontend & Dual-Engine SQL Backend for Hostel Room Allocation & Mess Management System",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "node server/index.mjs",
+    "build": "vite build",
+    "start": "node server/index.mjs",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "framer-motion": "^12.15.0",
+    "lucide-react": "^0.511.0",
+    "mysql2": "^3.14.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwind-merge": "^3.3.0",
+    "three": "^0.176.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.2",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.5",
+    "@types/three": "^0.176.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
